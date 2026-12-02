@@ -1,5 +1,16 @@
 name: Awesome CI Workflow
-on: [push, pull_request]
+
+on: 
+  push:
+    paths: 
+      - '!**/*.md'
+      - '!docs/**'
+
+  pull_request:
+    paths: 
+      - '!**/*.md'
+      - '!docs/**'
+
 permissions:
   pull-requests: write
   contents: write
